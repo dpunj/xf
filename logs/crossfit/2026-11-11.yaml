@@ -1,0 +1,8 @@
+date: "2026-11-11"
+gym: Top Training Club
+source: xf-note
+raw: |
+  B power snatch 4x1 · build to 75, cap 85 · ... - ended up struggling with the squat in the last few reps with 75.
+lifts:
+  - { block: B, movement: power_snatch, weight: 75, unit: lb, reps: 1, notes: "top weight; struggled with the receiving squat on the last few reps. Sets not recorded" }
+notes: "First session after ~2 weeks off (holidays). S (DL 4x4), C (21-15-9 bike + thrusters) and A not recorded."

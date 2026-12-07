@@ -21,7 +21,7 @@ crossfit:
 
     front_squat:
       1rm: { weight: 155, unit: lb, date: "2023-04-11", source: notion }
-      working: { weight: 125, unit: lb, sets: 2, reps: 3, date: "2026-10-26", program: "Top Training Club", notes: "3x3, after 115. Held back; more was there" }
+      working: { weight: 125, unit: lb, sets: 1, reps: 3, date: "2026-12-07", program: "Top Training Club", notes: "4x3, 115 then 125 last. Prior: 125 2x3 (2026-10-26)" }
 
     bench_press:
       1rm: { weight: 195, unit: lb, date: "2023-02-21", source: notion }
@@ -46,6 +46,9 @@ crossfit:
     power_clean:
       1rm: { weight: 145, unit: lb, date: "2026-10-26", program: "Top Training Club", notes: "from a triple, no touch-and-go. Untested single is higher" }
       working: { weight: 145, unit: lb, sets: 1, reps: 3, date: "2026-10-26", program: "Top Training Club", notes: "3x3 no touch-and-go; top set at 145" }
+
+    hang_power_clean:
+      working: { weight: 125, unit: lb, sets: 8, reps: 2, date: "2026-12-07", program: "Top Training Club", notes: "EMOM10 x2, at least 8 minutes at 125" }
 
     clean_and_jerk:
       # No 1RM on record (empty in Notion)

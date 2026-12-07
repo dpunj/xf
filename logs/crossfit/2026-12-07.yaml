@@ -1,0 +1,11 @@
+date: "2026-12-07"
+gym: Top Training Club
+source: xf-note
+raw: |
+  Emom at 125!!! Pretty much All of em hehe (at least 8)
+  FS last one at 125 (rest 115)
+lifts:
+  - { block: B, movement: hang_power_clean, weight: 125, unit: lb, sets: 8, reps: 2, notes: "EMOM10 x2, at least 8 of 10 minutes at 125. Planned top 115" }
+  - { block: S, movement: front_squat, weight: 115, unit: lb, sets: 3, reps: 3 }
+  - { block: S, movement: front_squat, weight: 125, unit: lb, sets: 1, reps: 3, notes: "last set. Matched 10/26 after ~5 weeks mostly off" }
+notes: "First session in ~4 weeks. C and A not recorded."
